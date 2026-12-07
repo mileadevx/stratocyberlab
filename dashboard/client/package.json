@@ -24,7 +24,7 @@
     "rollup-plugin-css-only": "^4.3.0",
     "rollup-plugin-livereload": "^2.0.0",
     "rollup-plugin-svelte": "^7.2.3",
-    "svelte": "^4.2.20"
+    "svelte": "^5.60.2"
   },
   "dependencies": {
     "@xterm/addon-fit": "^0.10.0",
