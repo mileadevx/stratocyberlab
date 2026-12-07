@@ -6,7 +6,7 @@ redis==5.2.1
 urllib3==2.5.0
 pandas==2.3.3
 tzlocal==5.3.1
-certifi==2025.10.5
+certifi==2026.10.18
 validators==0.35.0
 ipwhois==1.2.0
 psutil==7.1.3
