@@ -16,7 +16,7 @@ env:
 jobs:
 
   build-hackerlab:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     # Sets the permissions granted to the `GITHUB_TOKEN` for the actions in this job.
     permissions:
       contents: read
@@ -53,7 +53,7 @@ jobs:
           labels: ${{ steps.meta.outputs.labels }}
 
   build-dashboard:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     # Sets the permissions granted to the `GITHUB_TOKEN` for the actions in this job.
     permissions:
       contents: read
